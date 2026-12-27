@@ -13,8 +13,8 @@ on:
 
 jobs:
   terraform:
-    name: Terraform Validation
     runs-on: ubuntu-latest
+    timeout-minutes: 15
 
     defaults:
       run:
@@ -33,6 +33,8 @@ jobs:
 
       - name: Setup Terraform
         uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: "1.9.8"
 
       - name: Terraform Format
         run: terraform fmt -check -recursive
