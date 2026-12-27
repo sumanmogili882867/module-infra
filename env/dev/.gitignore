@@ -5,6 +5,8 @@
 *.tfstate
 *.tfstate.*
 
+#for git cicd
+
 # Terraform variable files
 *.tfvars
 *.tfvars.json
